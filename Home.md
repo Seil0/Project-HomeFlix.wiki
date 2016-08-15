@@ -5,6 +5,9 @@
 Download compiled .jar and execute it. HomeFlix will ask for a main directory and then restart.
 Now you can use all functions of HomeFlix.
 
+##Linux
+if you want play videos out of HomeFLix you must install [VLC media player](http://www.videolan.org/vlc/)
+
 ##Help
 - HomeFlix isn't starting after update    
   - delete the config.xml file and start HomeFlix again
