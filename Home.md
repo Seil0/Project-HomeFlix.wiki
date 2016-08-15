@@ -5,7 +5,7 @@
 Download compiled .jar and execute it. HomeFlix will ask for a main directory and then restart.
 Now you can use all functions of HomeFlix.
 
-##FAQ
+##Help
 - HomeFlix isn't starting after update    
   - delete the config.xml file and start HomeFlix again
 - can't choos a main color
@@ -17,4 +17,4 @@ Now you can use all functions of HomeFlix.
 - update doesn't work
   - we changed the update url so you have to download HomeFlix again
 - are my settings saved if i'm going to update or reinstall
-  - theoretically yes but there are some bugs 
+  - theoretically yes but there are some bugs. So in reality not.
