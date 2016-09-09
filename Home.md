@@ -32,7 +32,8 @@ Here is a example of this file:
 ]
 }
 ```
-feel free to create own .json files of your favourite pages
+feel free to create own .json files of your favourite pages 
+
 ##Help
 - HomeFlix isn't starting after update    
   - delete the config.xml file and start HomeFlix again
