@@ -9,7 +9,7 @@ Now you can use all functions of HomeFlix.
 if you want play videos out of HomeFLix you must install [VLC media player](http://www.videolan.org/vlc/)
 
 ##streaming  
-in HomeFlix 0.3.7 plasma bucket a basic streaming support has been integrated. This allows you to sort your favourite streaming title in HomeFLix. 
+in HomeFlix 0.3.7 plasma bucket a basic streaming support has been integrated. This allows you to sort your favourite streaming title in HomeFlix. 
 The streaming URL and a few other parameters are saved in a .json file.   
 Here is a example of this file:
 ```
