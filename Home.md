@@ -48,4 +48,4 @@ feel free to create own .json files of your favourite pages
 - update doesn't work
   - we changed the update url so you have to download HomeFlix again
 - are my settings saved if i'm going to update or reinstall
-  - theoretically yes but there are some bugs. So in reality not.
+  - theoretically yes but there are some bugs.
