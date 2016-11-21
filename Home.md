@@ -6,7 +6,7 @@ Download compiled .jar and execute it. HomeFlix will ask for a main directory an
 Now you can use all functions of HomeFlix.
 
 ##Linux
-if you want play videos out of HomeFLix you must install [VLC media player](http://www.videolan.org/vlc/)
+if you want play videos out of HomeFlix you must install [VLC media player](http://www.videolan.org/vlc/)
 
 ##streaming  
 in HomeFlix 0.3.7 plasma bucket a basic streaming support has been integrated. This allows you to sort your favourite streaming title in HomeFlix. 
