@@ -2,7 +2,7 @@
 
 ##installation
 
-Download compiled .jar and execute it. HomeFlix will ask for a main directory and then restart.
+Download the compiled .jar file and execute it. HomeFlix will ask for a main directory and then restart.
 Now you can use all functions of HomeFlix.
 
 ##Linux
