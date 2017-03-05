@@ -38,14 +38,14 @@ feel free to create own .json files of your favourite pages
 
 ##help
 - HomeFlix isn't starting after update    
-  - delete the config.xml file and start HomeFlix again
+  - delete the config.xml file and start HomeFlix again (Warning your settings will be deleted!)
 - can't choos a main color
   - restart HomeFlix
 - HomeFlix hangs or dosen't responde
   - try restarting it and check the movie names  
 - cann't start HomeFlix under Linux
-  - check your Java version. Java 8 update 91 is required
+  - check your Java version. Oracle Java 8 update 121 is required
 - update doesn't work
   - we changed the update url so you have to download HomeFlix again
-- are my settings saved if i'm going to update or reinstall
+- are my settings saved if i'm going to update or reinstall?
   - theoretically yes but there are some bugs.
