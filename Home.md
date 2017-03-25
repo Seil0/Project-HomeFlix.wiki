@@ -1,14 +1,14 @@
 # Welcome to the Project-HomeFlix wiki!
 
-##installation
+## installation
 
 Download the compiled .jar file and execute it. HomeFlix will ask for a main directory and then restart.
 Now you can use all functions of HomeFlix.
 
-##linux
+## linux
 if you want play videos out of HomeFlix you must install [VLC media player](http://www.videolan.org/vlc/)
 
-##streaming  
+## streaming  
 in HomeFlix 0.3.7 plasma bucket a basic streaming support has been integrated. This allows you to sort your favourite streaming title in HomeFlix. 
 The streaming URL and a few other parameters are saved in a .json file.   
 Here is a example of this file:
@@ -36,7 +36,7 @@ Here is a example of this file:
 ```
 feel free to create own .json files of your favourite pages 
 
-##help
+## help
 - HomeFlix isn't starting after update    
   - delete the config.xml file and start HomeFlix again (Warning your settings will be deleted!)
 - can't choos a main color
