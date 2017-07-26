@@ -28,7 +28,9 @@ For example the "cow" series:
   * glowing cow
     * solidify cow
       * fossilized cow
+
 A new name is always used with a new version, but a new version doesn't always get a new code name.
+
 Code Names:
 * bucket (0.3.7 - 0.4.0)
 * cow (0.5.0 - current)
