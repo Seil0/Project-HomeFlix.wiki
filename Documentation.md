@@ -1,6 +1,6 @@
 ## Build
 Project-HomeFlix uses maven to manage all dependencies and to build the Software. In order to build Project-HomeFlix
-make sure you have [Maven](https://maven.apache.org/) installed.
+make sure you have installed [Maven](https://maven.apache.org/).
 
 Clone Project-HomeFlix       
 `git clonehttps://github.com/Seil0/Project-HomeFlix.git`
