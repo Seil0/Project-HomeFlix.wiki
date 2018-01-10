@@ -18,8 +18,8 @@ Here is a example of this file:
 	{
 		"titel":"Big Buck Bunny",
 		"year":2008,
-		"season":0,
-        "episode":0,
+                "season":0,
+                "episode":0,
 		"resolution":"1080p60",
 		"streamUrl":"http://distribution.bbb3d.renderfarming.net/video/mp4/bbb_sunflower_1080p_60fps_normal.mp4"
 	},
@@ -27,7 +27,7 @@ Here is a example of this file:
 		"titel":"Big Buck Bunny",
 		"year":2008,
 		"season":0,
-        "episode":0,
+                "episode":0,
 		"resolution":"2160p60",
 		"streamUrl":"http://distribution.bbb3d.renderfarming.net/video/mp4/bbb_sunflower_2160p_60fps_normal.mp4"
 	}
