@@ -12,12 +12,12 @@ The final package can be found in /target.
 
 
 ## Used libraries and apis
-JFoenix: https://github.com/jfoenixadmin/JFoenix     
-minimal-json: https://github.com/ralfstx/minimal-json      
-sqlite-jdbc: https://github.com/xerial/sqlite-jdbc      
-apache commons io: https://commons.apache.org/proper/commons-io/        
-
-omdbapi: http://omdbapi.com/
+* JFoenix: https://github.com/jfoenixadmin/JFoenix
+* minimal-json: https://github.com/ralfstx/minimal-json
+* sqlite-jdbc: https://github.com/xerial/sqlite-jdbc
+* apache commons io: https://commons.apache.org/proper/commons-io/
+* Apache Log4j 2: https://logging.apache.org/log4j/2.x/
+* OMDb API: https://www.omdbapi.com/
 
 ## Naming-schema
 Project-HomeFlix versions are named after a special naming schema.
