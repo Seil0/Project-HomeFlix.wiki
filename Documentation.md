@@ -19,6 +19,26 @@ The final package can be found in /target.
 * Apache Log4j 2: https://logging.apache.org/log4j/2.x/
 * OMDb API: https://www.omdbapi.com/
 
+## Streaming support
+
+## Series support
+The series support is currently wip, it is divided in two parts.
+1. Series support for local files
+If you want HomeFlix to automatically detect the series correctly you must use the following **folder** structure:
+* **Main Film-Directory**
+   * Film 1
+   * Film 2
+   * **Series Name**
+      * **Season 1**
+         * Episode 1
+         * Episode 2
+      * **Season 2**
+   * Film 3
+
+2. Series support for streaming
+
+soon
+
 ## Naming-schema
 Project-HomeFlix versions are named after a special naming schema.
 The first part of the code name is plasma/glowing/solidify/fossilized, the second part is a random word.
