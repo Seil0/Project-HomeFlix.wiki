@@ -53,7 +53,8 @@ A new name is always used with a new version, but a new version doesn't always g
 
 Code Names:
 * bucket (0.3.7 - 0.4.0)
-* cow (0.5.0 - current)
-* vampire (future)
+* cow (0.5.0 - 0.5.2)
+* vampire (0.6 series)
+* dragon (0.7 series)
 
 #homeflixisbetterthannetflix
