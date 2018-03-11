@@ -8,8 +8,15 @@ Clone Project-HomeFlix
 go to the root folder of Project-HomeFlix and execute the following command      
 `mvn package`
 
-The final package can be found in /target.
+The final package can be found in /target.     
 
+If you want to use the omdb API you'll need to add a apikey.json in /resources
+``` json
+{
+    "omdbAPIKey":"YOURKEY",
+    "tmdbAPIKey":"YOURKEY"
+}
+```
 
 ## Used libraries and apis
 * JFoenix: https://github.com/jfoenixadmin/JFoenix
@@ -18,8 +25,6 @@ The final package can be found in /target.
 * apache commons io: https://commons.apache.org/proper/commons-io/
 * Apache Log4j 2: https://logging.apache.org/log4j/2.x/
 * OMDb API: https://www.omdbapi.com/
-
-## Streaming support
 
 ## Series support
 The series support is currently wip, it is divided in two parts.
