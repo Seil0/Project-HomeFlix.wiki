@@ -12,8 +12,9 @@ If you want play videos out of HomeFlix you must install [VLC media player](http
 in HomeFlix 0.3.7 "plasma bucket" a basic streaming support has been integrated. This allows you to sort your favorite streaming title in HomeFlix. 
 The streaming URL and a few other parameters are saved in a .json file.   
 Here is a example of this file:
-```
+``` json
 {	
+	"entries":[
 	{
 		"title":"Big Buck Bunny",
 		"season":"",
