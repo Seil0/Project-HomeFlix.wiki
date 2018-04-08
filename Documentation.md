@@ -54,12 +54,14 @@ For example the "cow" series:
     * solidify cow
       * fossilized cow
 
-A new name is always used with a new version, but a new version doesn't always get a new code name.
+A new name is always used with a new version, but a new version doesn't always get a new code name. HomeFlix versions are always named after an animal species or mythical creatures. It must not be obvious.
 
 Code Names:
 * bucket (0.3.7 - 0.4.0)
 * cow (0.5.0 - 0.5.2)
 * vampire (0.6 series)
 * dragon (0.7 series)
+* troll (0.8 series)
+* klimpaloon (0.9 series)
 
 #homeflixisbetterthannetflix
