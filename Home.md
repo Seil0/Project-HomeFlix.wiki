@@ -23,13 +23,13 @@ Here is a example of this file:
         {
 		"title":"Caminandes",
 		"season":"1",
-        "episode":"1",
+                "episode":"1",
 		"streamUrl":"http://www.caminandes.com/download/01_llama_drama_1080p.mp4"
 	},
         {
 		"title":"Caminandes",
 		"season":"1",
-        "episode":"2",
+                "episode":"2",
 		"streamUrl":"http://www.caminandes.com/download/02_gran_dillama_1080p.mp4"
 	}
 ]
