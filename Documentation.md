@@ -42,7 +42,6 @@ If you want HomeFlix to automatically detect the series correctly you must use t
 
 2. Series support for streaming
 If you want to add a new series using the HomeFlix streaming support, you have to use the following scheme:
-**currently a series must always start with season 1 episode 1 , there are now jumps other than +1 allowed!**
 
 ```
 {
